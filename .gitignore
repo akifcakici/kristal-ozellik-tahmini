@@ -1,0 +1,14 @@
+.env
+.venv/
+.venv_graphrag/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.vscode/
+.report_work/
+_link_check/
+scale_artifacts/
+mof_graphrag_expanded/logs/
+results/query_history.jsonl
+*.zip
+.pytest_tmp*/
